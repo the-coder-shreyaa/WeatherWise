@@ -40,5 +40,7 @@ python -m streamlit run app.py
 Hosted on Streamlit Community Cloud.
 
 👩‍💻 Developer
+Shreya Mishra
+https://github.com/the-coder-shreyaa
 
 Built as a Python portfolio project.
